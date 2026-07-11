@@ -1,0 +1,6 @@
+geopandas
+libpysal
+esda
+statsmodels
+pandas
+numpy
